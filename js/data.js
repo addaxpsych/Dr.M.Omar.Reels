@@ -54,7 +54,7 @@
 const PROJECT = {
 
   /* Shown at the top of the dashboard. Change this every time you push. */
-  lastUpdated: "2026-11-21",
+  lastUpdated: "2026-11-22",
 
   /* Order here = order the verdicts are listed on every version row. */
   reviewers: ["Hajar"],
@@ -241,29 +241,29 @@ const PROJECT = {
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/s_oxwxJf", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
-        { n: 21, title: "أهم قرار قبل عملية الليزر لتصحيح النظر… اختيار الدكتور", link: "https://f.io/fNNsCr36", status: "in-review",
+        { n: 21, title: "أهم قرار قبل عملية الليزر لتصحيح النظر… اختيار الدكتور", link: "https://f.io/fNNsCr36", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/VX8pJLpy", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
-        { n: 22, title: "سعر عملية الليزك وتكلفة الفيمتو ليزك في مصر", link: "https://f.io/MSrhumvB", status: "in-review",
+        { n: 22, title: "سعر عملية الليزك وتكلفة الفيمتو ليزك في مصر", link: "https://f.io/MSrhumvB", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/KD2vnL9h", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
-        { n: 23, title: "سوبر ليزك؟ HD ليزك؟ ألترا ليزك… الحقيقة ورا الأسماء", link: "https://f.io/b08rtGJq", status: "in-review",
+        { n: 23, title: "سوبر ليزك؟ HD ليزك؟ ألترا ليزك… الحقيقة ورا الأسماء", link: "https://f.io/b08rtGJq", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/_rGUCyu3", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
-        { n: 24, title: "ليه ناس كتير بتسافر مصر تعمل ليزر لتصحيح النظر؟", link: "https://f.io/JSnFBUjY", status: "in-review",
+        { n: 24, title: "ليه ناس كتير بتسافر مصر تعمل ليزر لتصحيح النظر؟", link: "https://f.io/JSnFBUjY", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/-9igMQIP", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
         /* Ep 25 is Ep 24 again, delivered in English. A Latin title renders LTR. */
-        { n: 25, title: "Why do so many people travel to Egypt for laser vision correction?", link: "https://f.io/ixv65yYL", status: "in-review",
+        { n: 25, title: "Why do so many people travel to Egypt for laser vision correction?", link: "https://f.io/ixv65yYL", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/6eZ11Fj9", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } },
         /* Ep 26 closes the series — a recap, not in scripts/Refractive.txt. */
-        { n: 26, title: "عملية تصحيح الإبصار قرار", link: "https://f.io/a-WcseLS", status: "in-review",
+        { n: 26, title: "عملية تصحيح الإبصار قرار", link: "https://f.io/a-WcseLS", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "pending" } } ],
           horizontal: { link: "https://f.io/MjFyJhER", status: "in-review",
                         versions: [ { v: 1, reviews: { Hajar: "pending" } } ] } }

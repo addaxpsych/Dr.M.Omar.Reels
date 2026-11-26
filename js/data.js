@@ -54,7 +54,7 @@
 const PROJECT = {
 
   /* Shown at the top of the dashboard. Change this every time you push. */
-  lastUpdated: "2026-11-23",
+  lastUpdated: "2026-11-26",
 
   /* Order here = order the verdicts are listed on every version row. */
   reviewers: ["Hajar"],
@@ -146,7 +146,8 @@ const PROJECT = {
                                     { v: 5, reviews: { Hajar: "pending" } },
                                     { v: 6, reviews: { Hajar: "pending" } },
                                     { v: 7, reviews: { Hajar: "pending" } },
-                                    { v: 9, reviews: { Hajar: "pending" } } ] } },
+                                    { v: 9, reviews: { Hajar: "pending" } },
+                                    { v: 10, reviews: { Hajar: "pending" } } ] } },
         { n: 2, title: "إزاي تاخد أفضل رؤية من عملية الليزر؟", link: null, status: "published",
           versions: [ { v: 1, reviews: { Hajar: "approved" } } ],
           horizontal: { link: "https://f.io/pCnLVoe2", status: "in-review",

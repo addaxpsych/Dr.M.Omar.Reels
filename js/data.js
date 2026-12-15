@@ -54,7 +54,7 @@
 const PROJECT = {
 
   /* Shown at the top of the dashboard. Change this every time you push. */
-  lastUpdated: "2026-12-14",
+  lastUpdated: "2026-12-15",
 
   /* Order here = order the verdicts are listed on every version row. */
   reviewers: ["Hajar"],
@@ -167,7 +167,8 @@ const PROJECT = {
                                     { v: 3, reviews: { Hajar: "pending" } },
                                     { v: 4, reviews: { Hajar: "pending" } },
                                     { v: 5, reviews: { Hajar: "pending" } },
-                                    { v: 6, reviews: { Hajar: "pending" } } ] } },
+                                    { v: 6, reviews: { Hajar: "pending" } } ,
+                                    { v: 7, reviews: { Hajar: "pending" } } ] } },
         { n: 4, title: "الليزر بيصلح النظر إزاي؟", link: "https://f.io/UXNc-lOb", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "revisions" } },
                       { v: 2, reviews: { Hajar: "approved" } } ],
@@ -176,7 +177,8 @@ const PROJECT = {
                                     { v: 2, reviews: { Hajar: "pending" } },
                                     { v: 3, reviews: { Hajar: "pending" } },
                                     { v: 4, reviews: { Hajar: "pending" } },
-                                    { v: 5, reviews: { Hajar: "pending" } } ] } },
+                                    { v: 5, reviews: { Hajar: "pending" } } ,
+                                    { v: 6, reviews: { Hajar: "pending" } } ] } },
         { n: 5, title: "هل كل مقاسات النظر اللي زي بعضها بيناسبها نفس عملية التصحيح؟", link: "https://f.io/dY_V6g1f", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "revisions" } },
                       { v: 2, reviews: { Hajar: "revisions" } },
@@ -186,7 +188,8 @@ const PROJECT = {
                                     { v: 2, reviews: { Hajar: "pending" } },
                                     { v: 3, reviews: { Hajar: "pending" } },
                                     { v: 4, reviews: { Hajar: "pending" } },
-                                    { v: 5, reviews: { Hajar: "pending" } } ] } },
+                                    { v: 5, reviews: { Hajar: "pending" } } ,
+                                    { v: 6, reviews: { Hajar: "pending" } } ] } },
         { n: 6, title: "ليه الفيمتو ليزك أفضل من الليزك؟", link: "https://f.io/AjJKfp-U", status: "published",
           versions: [ { v: 1, reviews: { Hajar: "revisions" } },
                       { v: 2, reviews: { Hajar: "pending" } },

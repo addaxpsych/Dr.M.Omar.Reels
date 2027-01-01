@@ -54,7 +54,7 @@
 const PROJECT = {
 
   /* Shown at the top of the dashboard. Change this every time you push. */
-  lastUpdated: "2026-12-29",
+  lastUpdated: "2027-01-01",
 
   /* Order here = order the verdicts are listed on every version row. */
   reviewers: ["Hajar"],
@@ -226,7 +226,8 @@ const PROJECT = {
                                     { v: 9, reviews: { Hajar: "pending" } },
                                     { v: 10, reviews: { Hajar: "pending" } },
                                     { v: 11, reviews: { Hajar: "pending" } },
-                                    { v: 12, reviews: { Hajar: "pending" } } ] } },
+                                    { v: 12, reviews: { Hajar: "pending" } },
+                                    { v: 13, reviews: { Hajar: "pending" } } ] } },
         { n: 8, title: "فيمتو سمايل برو… مش تطوير، دي ثورة", link: "https://f.io/cVeSSjU7", status: "published",
           versions: [ { v: 0, reviews: { Hajar: "pending" } },
                       { v: 1, reviews: { Hajar: "pending" } } ],
